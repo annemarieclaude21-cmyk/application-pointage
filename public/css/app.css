@@ -1,0 +1,80 @@
+:root {
+    --encre: #14213D;
+    --brume: #EDF0F4;
+    --ligne: #D5DBE3;
+    --texte-2: #5B6678;
+    --arrivee: #0F766E;
+    --depart: #B3261E;
+}
+
+body {
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    background: var(--brume);
+    color: var(--encre);
+    font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+    outline: 3px solid #2563EB;
+    outline-offset: 2px;
+}
+
+/* Barre du haut */
+.topbar { background: var(--encre); }
+.topbar .navbar-brand { color: #fff; font-weight: 600; }
+.topbar .nav-link {
+    color: #B8C2D6;
+    padding: 1rem;
+    border-bottom: 3px solid transparent;
+}
+.topbar .nav-link:hover { color: #fff; }
+.topbar .nav-link.active { color: #fff; border-bottom-color: #fff; }
+
+/* Panneaux plats */
+.panel {
+    background: #fff;
+    border: 1px solid var(--ligne);
+    border-radius: 6px;
+}
+
+/* Horloge */
+.horloge {
+    font-size: clamp(3rem, 11vw, 5.5rem);
+    font-weight: 600;
+    line-height: 1;
+    text-align: center;
+}
+.date-jour { text-align: center; color: var(--texte-2); }
+
+/* Boutons */
+.btn-encre { background: var(--encre); border-color: var(--encre); color: #fff; }
+.btn-encre:hover { background: #0d1630; border-color: #0d1630; color: #fff; }
+.btn-arrivee { background: var(--arrivee); border-color: var(--arrivee); color: #fff; }
+.btn-arrivee:hover { background: #0b5f59; border-color: #0b5f59; color: #fff; }
+.btn-depart { background: var(--depart); border-color: var(--depart); color: #fff; }
+.btn-depart:hover { background: #8f1d17; border-color: #8f1d17; color: #fff; }
+.btn-outline-danger {
+    --bs-btn-color: var(--depart);
+    --bs-btn-border-color: var(--depart);
+    --bs-btn-hover-bg: var(--depart);
+    --bs-btn-hover-border-color: var(--depart);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: var(--depart);
+    --bs-btn-active-border-color: var(--depart);
+}
+
+/* Messages */
+.alert { border-radius: 6px; border: 1px solid; border-left-width: 5px; }
+.alert-success { background: #E6F4F1; border-color: var(--arrivee); color: #0b4f4a; }
+.alert-danger { background: #FBECEB; border-color: var(--depart); color: #7a1812; }
+
+/* Tableaux */
+.table-pointage thead th {
+    font-weight: 500;
+    color: var(--texte-2);
+    border-bottom: 1px solid var(--ligne);
+    padding: .85rem 1rem;
+    white-space: nowrap;
+}
+.table-pointage td { padding: .85rem 1rem; border-color: var(--ligne); }
+.statut-sur-site { color: var(--arrivee); font-weight: 500; }
